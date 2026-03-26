@@ -1,0 +1,4 @@
+project_id = "jwwwzxeyrpplvneoqqnw"
+
+[functions.crop-recommend]
+verify_jwt = false
